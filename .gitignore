@@ -1,0 +1,11 @@
+# Keep the original photo locally; the website uses assets/portrait.jpg.
+/证件照.jpg
+
+# Local caches, logs and preview artifacts.
+Thumbs.db
+.DS_Store
+*.log
+/node_modules/
+/.publish/
+/preview-*.png
+/preview-*.jpg

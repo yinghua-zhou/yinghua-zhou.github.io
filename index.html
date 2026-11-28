@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="周应华（Harry）的学术主页，华南理工大学在读博士生。研究方向、学术成果与科研经历。">
+  <title>周应华 Harry · 学术主页</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="profile.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">跳至正文</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#top" aria-label="周应华，返回首页" data-profile="name">周应华</a>
+      <div class="navigation">
+        <nav id="site-nav" aria-label="主导航">
+          <a href="#about" data-i18n="about">关于我</a>
+          <a href="#publications" data-i18n="publications">学术成果</a>
+          <a href="#experience" data-i18n="experience">学术经历</a>
+          <a href="#research" data-i18n="research">研究方向</a>
+          <a href="#contact" data-i18n="contact">联系</a>
+          <a id="cv-link" hidden>CV</a>
+        </nav>
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to English">EN</button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-layout wrap" id="top">
+    <aside class="profile-sidebar" aria-label="个人资料">
+      <div class="profile-identity">
+        <figure class="portrait-frame"><img src="assets/portrait.jpg" width="750" height="1050" alt="周应华的个人照片" fetchpriority="high"></figure>
+        <div class="identity-copy">
+          <div class="profile-name-row"><h1 id="profile-name" data-profile="name">周应华</h1><span class="alternate-name" data-profile="alternateName">Harry</span></div>
+          <p class="profile-role" data-profile="role">博士研究生</p>
+          <p class="profile-university" data-profile="university">华南理工大学</p>
+        </div>
+      </div>
+      <div class="profile-shortcuts" aria-label="个人资料快捷链接">
+        <a href="#contact" data-shortcut="contact" title="联系方式" aria-label="联系方式"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></a>
+        <a href="#experience" data-shortcut="experience" title="学术经历" aria-label="学术经历"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 10-5 10 5-10 5L2 8Z"/><path d="M6 10v6c4 3 8 3 12 0v-6M22 8v8"/></svg></a>
+        <a href="#publications" data-shortcut="publications" title="学术成果" aria-label="学术成果"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5c-3-2-7-2-10-1v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Z"/><path d="M12 5v15"/></svg></a>
+        <a href="#research" data-shortcut="research" title="研究方向" aria-label="研究方向"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M8 11h5M10.5 8.5v5"/></svg></a>
+      </div>
+      <div class="sidebar-panel">
+        <h2 data-i18n="researchInterests">研究兴趣</h2>
+        <div id="research-tags" class="interest-list" aria-label="研究关键词" hidden></div>
+        <p id="sidebar-research-placeholder" data-i18n="sidebarResearchPlaceholder">研究方向与关键词待补充</p>
+      </div>
+      <p class="sidebar-note" data-i18n="welcome">欢迎交流与合作</p>
+    </aside>
+
+    <main class="academic-content" id="main">
+      <section class="content-section about-section" id="about" aria-labelledby="about-title">
+        <h2 id="about-title" data-i18n="aboutTitle">关于我</h2>
+        <div class="about-copy">
+          <p data-profile="bio">你好，我是周应华（Harry），目前在华南理工大学攻读博士学位。欢迎来到我的个人主页，这里将记录我的研究兴趣、学术成果与科研经历。</p>
+          <p class="about-status" data-i18n="aboutStatus">研究方向与成果资料正在整理，后续将持续更新。</p>
+        </div>
+      </section>
+
+      <section class="content-section" id="publications" aria-labelledby="publications-title">
+        <div class="section-heading"><h2 id="publications-title" data-i18n="selectedPublications">代表性成果</h2><span class="section-caption" data-i18n="publicationTypes">论文与学术报告</span></div>
+        <div id="publication-list" class="publication-list"></div>
+      </section>
+
+      <section class="content-section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading"><h2 id="experience-title" data-i18n="experience">学术经历</h2><span class="section-caption" data-i18n="education">教育与科研</span></div>
+        <div id="experience-list" class="timeline"></div>
+      </section>
+
+      <section class="content-section" id="research" aria-labelledby="research-title">
+        <div class="section-heading"><h2 id="research-title" data-i18n="research">研究方向</h2></div>
+        <p class="section-note" id="research-note" data-i18n="researchNote">具体研究课题、方法与合作方向将在这里介绍。</p>
+        <div class="research-grid" id="research-list"></div>
+      </section>
+
+      <section class="content-section contact-section" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title" data-i18n="contactTitle">联系我</h2>
+        <p class="contact-description" data-i18n="contactDescription">欢迎就相关研究、学术问题与合作机会交流。</p>
+        <div class="contact-details"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><a id="email-link" class="email-link" hidden></a><span id="email-placeholder" class="email-placeholder" data-i18n="emailPlaceholder">公开邮箱待补充</span></div>
+        <div class="social-links" id="social-links" hidden></div>
+      </section>
+      <footer class="site-footer"><p>© <span id="current-year">2026</span> <span data-profile="name">周应华</span><span class="footer-separator">·</span><span data-i18n="academic">学术主页</span></p><a href="#top" data-i18n="backToTop">回到顶部</a></footer>
+    </main>
+  </div>
+  <noscript><p class="noscript-message">请启用 JavaScript 以查看学术成果、学术经历及完整的个人资料。</p></noscript>
+</body>
+</html>
