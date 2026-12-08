@@ -1,8 +1,8 @@
 # 周应华 Harry · 学术主页
 
-默认网址：[lx312613-del.github.io](https://lx312613-del.github.io/)
+默认网址：[yinghua-zhou.github.io](https://yinghua-zhou.github.io/)
 
-代码仓库：[lx312613-del/lx312613-del.github.io](https://github.com/lx312613-del/lx312613-del.github.io)
+代码仓库：[yinghua-zhou/yinghua-zhou.github.io](https://github.com/yinghua-zhou/yinghua-zhou.github.io)
 
 网页为原生 HTML、CSS、JavaScript 静态网站，无需安装依赖，也无需构建。按提供的参考图采用左侧个人资料、右侧学术内容的双栏布局，以白色、橙金色和浅柠檬黄搭配衬线标题，使用金色标题下划线、暖色图标与浅黄色重点卡片。手机上自动改为单栏。
 
@@ -35,6 +35,24 @@ python -m http.server 4173 --bind 127.0.0.1
 原始 `证件照.jpg` 保留在文件夹中。网页使用 `assets/portrait.jpg`，未修改原照片。
 
 ## 更新资料
+
+### 一键同步到线上
+
+本文件夹已连接到上面的 GitHub 仓库。日常更新只需：
+
+1. 修改 `profile.js` 等网页文件并保存，可以先双击 `index.html` 预览。
+2. 双击本文件夹里的 **`一键更新主页.cmd`**。
+3. 等待窗口显示 **“更新已上线”**，再打开主页。必要时按 `Ctrl+F5` 刷新。
+
+第一次上传若出现 GitHub 登录页面，请使用 `yinghua-zhou` 账号完成 Git Credential Manager 授权。Git 凭据由 Windows 凭据管理器保存，脚本不包含密码或令牌。此后通常无需再次登录。仅修改本地文件不会立即改变网站，运行更新脚本后才会同步。
+
+脚本会保存修改、合并 GitHub 上可自动合并的更新、推送 `main` 分支，并检查线上版本。无修改时不会重复生成提交；发生冲突会停止上传并保留本地修改。上传完成但部署暂未确认时，窗口会明确提示。
+
+自动同步范围是网页主文件、`assets/`、README、`.gitignore`、`.nojekyll` 以及更新脚本。新增图片、论文附件、简历请放在 `assets/` 中；根目录其他新文件需要另行加入脚本的 `$PublishFiles` 列表。原始 `证件照.jpg` 不会被上传；更换主页照片请替换 `assets/portrait.jpg`。`site-version.txt` 是脚本自动生成的部署检查标记，无需手动编辑。
+
+`publish.ps1` 是更新程序，`一键更新主页.cmd` 是双击入口，`.git/` 保存版本历史和仓库连接，请保留。脚本会自动寻找已安装的 Git 或 Codex 随附的 Git；换电脑后若找不到 Git，请安装 [Git for Windows](https://git-scm.com/download/win)。
+
+### 修改具体内容
 
 编辑 `profile.js` 中的 `window.PROFILE`。中英文文本使用 `{ zh: '中文', en: 'English' }`；也可以直接填写一个字符串，两种语言都会使用该内容。修改后保存并刷新浏览器。
 
